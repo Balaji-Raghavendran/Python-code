@@ -1,3 +1,2 @@
-text = input("enter a string:")
-if text == str:
-    print(text==str)
+for i in range(5,0,-1):
+    print(i) 
