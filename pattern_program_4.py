@@ -1,4 +1,4 @@
-n = 5
+n = int(input("enter a number to form pyramid:"))
 for i in range(1,n+1):          
     for k in range(n-i):        # every time the row gets subtracted for the space ex : 5-1= 4 spaces
         print(" ",end="")       #prints the space
