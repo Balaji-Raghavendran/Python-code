@@ -6,4 +6,3 @@ for i in range(len(text)):            #Direct string value is not used for range
     else:
         words += text[i].upper()
 print(words)
-    
